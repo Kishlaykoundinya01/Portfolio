@@ -666,19 +666,36 @@ main {
 
 /* skills */
 
-.skills-title { 
-  margin-bottom: 20px; 
-  color: white;
+
+.title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.skills-section-container {
+  margin-top: 40px;
+}
+
+.skills-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
 }
 
 .skills-category {
-  margin-bottom: 2rem;
   color: white;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 20px;
+  flex: 0 1 auto;
 }
 
 .skills-subtitle {
-  font-size: 1.3rem;
-  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
   font-weight: 600;
 }
 
@@ -692,30 +709,24 @@ main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 90px;
+  width: 80px;
   text-align: center;
   cursor: pointer;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.skill-item:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-}
-
-.skill-item img {
-  width: 48px;
-  height: 48px;
   transition: transform 0.3s ease;
 }
 
-.skill-item:hover img {
-  transform: scale(1.1);
+.skill-item:hover {
+  transform: translateY(-5px);
+}
+
+.skill-item img {
+  width: 40px;
+  height: 40px;
 }
 
 .skill-item p {
-  margin-top: 0.4rem;
-  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
 }
 
 
